@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+.env.local
+devops/docker/.env
+
+# Composer vendor (if installed locally)
+/vendor/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

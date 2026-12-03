@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.env
+.env.*
+devops/database
+devops/scripts
+devops/docs
+devops/Makefile
+devops/docker/.env
+devops/docker/docker-compose.yml
+*.md
+*.ps1
+sqlcode
+__pycache__
+.DS_Store
+Thumbs.db

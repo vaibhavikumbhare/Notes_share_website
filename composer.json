@@ -1,0 +1,17 @@
+{
+  "name": "project-dbms/student-notes-portal",
+  "description": "Student Notes Sharing System with Admin Approval (PHP + MariaDB/MySQL)",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "ext-mysqli": "*",
+    "ext-json": "*",
+    "ext-fileinfo": "*",
+    "ext-session": "*"
+  },
+  "scripts": {
+    "lint": "find . -maxdepth 2 -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "serve": "php -S 0.0.0.0:8080"
+  }
+}
